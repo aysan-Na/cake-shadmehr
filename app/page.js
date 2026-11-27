@@ -9,7 +9,7 @@ export default function Home() {
     <div>
       <Section />
       <ProductsSlide/>
-      <About />
+      
     </div>
   );
 }
