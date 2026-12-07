@@ -1,7 +1,6 @@
 .footer{
     background-color: var(--color-font);
     padding: 40px 0;
-    margin-top: 40px;
 }
 .footer hr{
     width: 85%;
@@ -40,7 +39,7 @@
     
 }
 .logo img{
-    width: 150px;
+    width: 120px;
 }
 .footer_end {
     display: flex;

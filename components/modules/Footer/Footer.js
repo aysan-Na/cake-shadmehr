@@ -17,7 +17,7 @@ export default function Footer() {
                 <div className={styles.footer_right}>
                     <a href="blankaMain.html">
                         <div className={styles.logo} >
-                            <img src="/img/logo.png"/>
+                            <img src="/img/logo-noBg.png"/>
                         </div>
                     </a>
                 </div>

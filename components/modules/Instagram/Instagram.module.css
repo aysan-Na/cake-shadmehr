@@ -1,0 +1,72 @@
+.instagram{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 0 auto;
+    padding: 40px 0 0 40px;
+}
+.instagram .insta_id{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    /* margin-right: 140px; */
+    margin-top: 20px;
+
+}
+.instagram .insta_id span{
+    font-family: pofak;
+    font-size: 42px;
+    letter-spacing: 2;
+    font-weight: 500;
+}
+.instagram .insta_id span:first-child{
+    color: var(--color-orange);
+}
+.instagram .insta_id span:last-child{
+    color: var(--color-brown);
+
+}   
+.instagram .insta_id p{
+    font-family: pofak;
+    color: #4f2009;
+    /* color: #000000; */
+    font-weight: 600;
+    font-size: 42px;
+}
+.insta_img img{
+    width: 350px;
+}
+@media (max-width: 850px) {
+    .instagram .insta_id p{
+        font-size: 34px;
+    }
+    .instagram .insta_img img{
+        width: 255px;
+    }
+}
+
+@media (max-width: 640px) {
+    .instagram .insta_img img{
+        width: 235px;
+    }
+    .instagram .insta_id p{
+        font-size: 22px;
+    }
+    .instagram .insta_id span{
+        font-size: 24px;
+
+    }
+}
+
+@media (max-width: 500px) {
+    .instagram .insta_img img{
+        width: 180px;
+    }
+    .instagram .insta_id p{
+        font-size: 20px;
+    }
+    .instagram .insta_id span{
+        font-size: 22px;
+    }
+}
